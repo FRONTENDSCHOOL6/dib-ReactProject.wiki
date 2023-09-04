@@ -3,7 +3,7 @@
 "dib" 프로젝트 과정이 담겨있는 공간입니다.
 <br>
 
-👨‍👨‍👦‍👦 팀원 소개
+👨‍👨‍👦‍👦 Team
 ---
 
 | [이호(L)](https://github.com/bomlang)                |                 [전진승](https://github.com/wlstmd1004v)                  |         [양정아](https://github.com/jjang-aaa)         |         [강예나](https://github.com/yenaf)        |
