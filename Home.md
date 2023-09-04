@@ -1,1 +1,3 @@
-Welcome to the dib-ReactProject wiki!
+안녕하세요. dib 입니다. 😊
+
+"dib" 프로젝트 과정이 담겨있는 공간입니다.
