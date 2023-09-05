@@ -4,7 +4,7 @@
 4. react 
 5. Pocketbase - DB
 6. eslint - 컨벤션
-7. pirttier - 컨벤션
+7. piettier - 컨벤션
 8. framer motion - 애니메이션(같이공부)
 9. zustand - 상태관리 라이브러리(같이공부)
 10. React Query - 데이터 캐시 라이브러리(같이공부)
