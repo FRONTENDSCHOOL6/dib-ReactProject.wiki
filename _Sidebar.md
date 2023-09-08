@@ -12,5 +12,4 @@
 ### 기록
 ---
 * [회의록목록](https://github.com/FRONTENDSCHOOL6/dib-ReactProject/wiki/회의록목록)
-* [데일리목록](https://github.com/FRONTENDSCHOOL6/dib-ReactProject/wiki/데일리목록)
 * [피그마시안](https://github.com/FRONTENDSCHOOL6/dib-ReactProject/wiki/피그마시안)
