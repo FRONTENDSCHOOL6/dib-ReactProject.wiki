@@ -7,6 +7,7 @@
 ---
 * [팀규칙](https://github.com/FRONTENDSCHOOL6/dib-ReactProject/wiki/팀규칙)
 * [컨벤션](https://github.com/FRONTENDSCHOOL6/dib-ReactProject/wiki/컨벤션)
+* [기술 스택](https://github.com/FRONTENDSCHOOL6/dib-ReactProject/wiki/기술 스택)
 
 ### 기록
 ---
