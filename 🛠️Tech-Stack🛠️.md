@@ -1,4 +1,3 @@
-🛠️Tech Stack🛠️
 1. html
 2. tailwind
 3. vite
