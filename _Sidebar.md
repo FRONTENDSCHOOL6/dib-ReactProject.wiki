@@ -1,7 +1,6 @@
 ###  기획문서
 ---
 * [기획서](https://github.com/FRONTENDSCHOOL6/dib-ReactProject/wiki/기획서)
-* [스토리보드](https://github.com/FRONTENDSCHOOL6/dib-ReactProject/wiki/스토리보드)
 
 ### 팀규칙
 ---
